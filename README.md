@@ -1,26 +1,19 @@
 # PGLN website
 
-A responsive, static portfolio site for PGLN, built with HTML, CSS, and a small JavaScript menu controller.
+A responsive static portfolio site for PGLN, built with HTML, CSS, and a small JavaScript menu controller.
 
 ## Live site
 
-https://dj50rmzbflk1j.cloudfront.net/
+https://www.pgln.co.za/
 
-## Files
+## Features
 
-- `index.html` — portfolio and packages
-- `styles.css` — responsive layout, artwork, and motion
-- `script.js` — mobile navigation and reveal transitions
-- `privacy.html` — privacy policy
-- `pgln-logo.png` — PGLN 26 logo asset
-
-The project showcase links to live work. The privacy policy reflects the current site behavior and should be updated if analytics, forms, or other data collection are added.
+- Responsive portfolio and packages for web development projects
+- CSS-drawn directional arrows and motion with reduced-motion support
+- SVG favicon and social sharing metadata
+- Search-focused page titles, descriptions, and structured business information
+- Privacy policy at `privacy.html`
 
 ## Hosting
 
-The site is hosted in a private S3 bucket in `af-south-1`, with CloudFront providing HTTPS and redirecting HTTP visitors. Upload files with AWS CLI using the configured deployment profile:
-
-```powershell
-aws s3 sync . s3://pgln-website-2026-af-south-904560149590 --exclude ".git/*" --exclude ".git"
-```
-
+The site is stored in a private S3 bucket in `af-south-1` and served through CloudFront with HTTPS. The CloudFront origin uses origin access control.
