@@ -4,7 +4,7 @@ A responsive, static portfolio site for PGLN, built with HTML, CSS, and a small 
 
 ## Live site
 
-http://pgln-website-2026-af-south-904560149590.s3-website.af-south-1.amazonaws.com/
+https://dj50rmzbflk1j.cloudfront.net/
 
 ## Files
 
@@ -18,8 +18,9 @@ The project showcase links to live work. The privacy policy reflects the current
 
 ## Hosting
 
-The site is configured for static website hosting in S3, in `af-south-1`. Upload files with AWS CLI using the configured deployment profile:
+The site is hosted in a private S3 bucket in `af-south-1`, with CloudFront providing HTTPS and redirecting HTTP visitors. Upload files with AWS CLI using the configured deployment profile:
 
 ```powershell
 aws s3 sync . s3://pgln-website-2026-af-south-904560149590 --exclude ".git/*" --exclude ".git"
 ```
+
