@@ -1,13 +1,25 @@
 # PGLN website
 
-A responsive, static portfolio site for PGLN, built with HTML, CSS, and a small JavaScript menu controller. It can be published as-is with GitHub Pages and later served from an S3 static website bucket.
+A responsive, static portfolio site for PGLN, built with HTML, CSS, and a small JavaScript menu controller.
 
-## Preview locally
+## Live site
 
-Open `index.html` in a browser. Google Fonts are loaded from the web; system fallbacks are included.
+http://pgln-website-2026-af-south-904560149590.s3-website.af-south-1.amazonaws.com/
 
-## GitHub Pages
+## Files
 
-Push this folder to a GitHub repository, then choose **Settings → Pages → Deploy from a branch**, select the branch and `/ (root)`. The site has no build step.
+- `index.html` — portfolio and packages
+- `styles.css` — responsive layout, artwork, and motion
+- `script.js` — mobile navigation and reveal transitions
+- `privacy.html` — privacy policy
+- `pgln-logo.png` — PGLN 26 logo asset
 
-The project tiles are concept directions created for this portfolio and should be presented as such, not as completed client work.
+The project showcase links to live work. The privacy policy reflects the current site behavior and should be updated if analytics, forms, or other data collection are added.
+
+## Hosting
+
+The site is configured for static website hosting in S3, in `af-south-1`. Upload files with AWS CLI using the configured deployment profile:
+
+```powershell
+aws s3 sync . s3://pgln-website-2026-af-south-904560149590 --exclude ".git/*" --exclude ".git"
+```
