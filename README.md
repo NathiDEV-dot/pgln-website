@@ -17,3 +17,6 @@ https://www.pgln.co.za/
 ## Hosting
 
 The site is stored in a private S3 bucket in `af-south-1` and served through CloudFront with HTTPS. The CloudFront origin uses origin access control.
+
+- sitemap.xml and obots.txt support search engine discovery.
+
